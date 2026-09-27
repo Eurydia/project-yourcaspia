@@ -17,7 +17,12 @@ import { SiteSoundService } from "./services/site-sound.service";
 
 @Component({
   selector: "app-root",
-  imports: [BouquetComponent, ConfettiLayerComponent, LetterCardComponent, SoundToggleComponent],
+  imports: [
+    BouquetComponent,
+    ConfettiLayerComponent,
+    LetterCardComponent,
+    SoundToggleComponent,
+  ],
   templateUrl: "./app.html",
   styleUrl: "./app.css",
   changeDetection: ChangeDetectionStrategy.OnPush,
@@ -40,7 +45,7 @@ export class App implements OnDestroy {
   pressFlower(): void {
     if (this.letterOpen()) return;
 
-    this.swayDirection.set(Math.random() < .5 ? "left" : "right");
+    this.swayDirection.set(Math.random() < 0.5 ? "left" : "right");
     this.bouncePhase.update((phase) => (phase === "a" ? "b" : "a"));
     this.sound.playHooray();
     const burstId = this.nextBurstId++;
@@ -50,7 +55,9 @@ export class App implements OnDestroy {
     ]);
     this.burstTimers.push(
       setTimeout(() => {
-        this.bursts.update((bursts) => bursts.filter(({ id }) => id !== burstId));
+        this.bursts.update((bursts) =>
+          bursts.filter(({ id }) => id !== burstId),
+        );
       }, 6500),
     );
 

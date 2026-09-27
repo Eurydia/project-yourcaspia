@@ -43,7 +43,9 @@
   scrollbar-color: #c4a2a5 transparent;
   animation: rise-in 320ms cubic-bezier(0.2, 0.75, 0.25, 1) both;
 }
-.letter:focus { outline: none; }
+.letter:focus {
+  outline: none;
+}
 .letter-border {
   position: absolute;
   inset: 0.65rem;

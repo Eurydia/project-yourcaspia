@@ -4,9 +4,12 @@ import { Injectable, type OnDestroy, signal } from "@angular/core";
 export class SiteSoundService implements OnDestroy {
   readonly muted = signal(false);
 
-  private readonly cheerAudio = typeof Audio === "undefined"
-    ? null
-    : Object.assign(new Audio("audio/group-yay-cheer.mp3"), { preload: "auto" });
+  private readonly cheerAudio =
+    typeof Audio === "undefined"
+      ? null
+      : Object.assign(new Audio("audio/group-yay-cheer.mp3"), {
+          preload: "auto",
+        });
   private readonly activeEffects = new Set<HTMLAudioElement>();
 
   toggleMuted(): void {
@@ -23,9 +26,11 @@ export class SiteSoundService implements OnDestroy {
     if (this.muted() || !this.cheerAudio) return;
 
     const audio = this.cheerAudio.cloneNode() as HTMLAudioElement;
-    audio.volume = .9;
+    audio.volume = 0.9;
     this.activeEffects.add(audio);
-    audio.addEventListener("ended", () => this.activeEffects.delete(audio), { once: true });
+    audio.addEventListener("ended", () => this.activeEffects.delete(audio), {
+      once: true,
+    });
     void audio.play().catch(() => this.activeEffects.delete(audio));
   }
 

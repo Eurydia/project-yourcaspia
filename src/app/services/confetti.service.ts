@@ -20,10 +20,10 @@ export class ConfettiService {
       x: 2 + Math.random() * 96,
       startY: -18 + Math.random() * 16,
       size: 4 + Math.random() * 7,
-      delay: Math.random() * .55,
+      delay: Math.random() * 0.55,
       duration: 2.8 + Math.random() * 2.9,
       drift: -150 + Math.random() * 300,
-      rotation: (Math.random() < .5 ? -1 : 1) * (360 + Math.random() * 720),
+      rotation: (Math.random() < 0.5 ? -1 : 1) * (360 + Math.random() * 720),
       color: this.colors[Math.floor(Math.random() * this.colors.length)],
       shape: this.shapes[Math.floor(Math.random() * this.shapes.length)],
     }));

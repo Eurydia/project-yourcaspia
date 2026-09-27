@@ -8,19 +8,19 @@
   width: 100%;
   height: auto;
   overflow: visible;
-  filter: drop-shadow(0 .75rem .7rem rgba(47, 64, 49, .12));
+  filter: drop-shadow(0 0.75rem 0.7rem rgba(47, 64, 49, 0.12));
 }
 
 .chrysanthemum-heads {
-  filter: drop-shadow(0 .4rem .4rem rgba(116, 72, 82, .14));
+  filter: drop-shadow(0 0.4rem 0.4rem rgba(116, 72, 82, 0.14));
 }
 
 .ivory-head {
-  filter: saturate(.62) brightness(1.08);
+  filter: saturate(0.62) brightness(1.08);
 }
 
 .lavender-back,
 .lavender-middle,
 .lavender-front {
-  filter: drop-shadow(0 1px 1px rgba(102, 69, 81, .15));
+  filter: drop-shadow(0 1px 1px rgba(102, 69, 81, 0.15));
 }
