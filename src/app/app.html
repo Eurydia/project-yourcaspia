@@ -1,0 +1,24 @@
+<main class="caspia-scene">
+  <div class="flower-stage">
+    <button
+      #flowerButton
+      type="button"
+      class="flower-button"
+      [class.bounce-a]="bouncePhase() === 'a'"
+      [class.bounce-b]="bouncePhase() === 'b'"
+      [style.--sway-out]="swayDirection() === 'left' ? '-4deg' : '4deg'"
+      [style.--sway-back]="swayDirection() === 'left' ? '2.5deg' : '-2.5deg'"
+      aria-label="Press the chrysanthemum and sea lavender five times to open a letter"
+      (click)="pressFlower()"
+    >
+      <app-bouquet />
+    </button>
+  </div>
+
+  <app-confetti-layer [bursts]="bursts()" />
+  <app-sound-toggle />
+
+  @if (letterOpen()) {
+    <app-letter-card (closed)="closeLetter()" />
+  }
+</main>

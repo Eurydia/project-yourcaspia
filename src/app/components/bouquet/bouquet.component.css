@@ -1,0 +1,26 @@
+:host {
+  display: block;
+  width: 100%;
+}
+
+.bouquet {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+  filter: drop-shadow(0 .75rem .7rem rgba(47, 64, 49, .12));
+}
+
+.chrysanthemum-heads {
+  filter: drop-shadow(0 .4rem .4rem rgba(116, 72, 82, .14));
+}
+
+.ivory-head {
+  filter: saturate(.62) brightness(1.08);
+}
+
+.lavender-back,
+.lavender-middle,
+.lavender-front {
+  filter: drop-shadow(0 1px 1px rgba(102, 69, 81, .15));
+}

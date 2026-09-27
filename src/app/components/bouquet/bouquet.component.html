@@ -1,0 +1,193 @@
+<svg
+  class="bouquet"
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 800 800"
+  aria-hidden="true"
+  focusable="false"
+>
+  <defs>
+    <linearGradient id="bouquet-stem" x1="0" y1="1" x2=".8" y2="0">
+      <stop stop-color="#3f634b" />
+      <stop offset=".7" stop-color="#789571" />
+      <stop offset="1" stop-color="#9daf85" />
+    </linearGradient>
+    <linearGradient id="bouquet-leaf" x1="0" y1="1" x2="1" y2=".2">
+      <stop stop-color="#476d51" />
+      <stop offset=".68" stop-color="#86a17a" />
+      <stop offset="1" stop-color="#b5c39a" />
+    </linearGradient>
+    <linearGradient id="bouquet-outer" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#dfa6b4" />
+      <stop offset=".48" stop-color="#f7dce0" />
+      <stop offset="1" stop-color="#fff7eb" />
+    </linearGradient>
+    <linearGradient id="bouquet-middle" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#e9bdc2" />
+      <stop offset=".46" stop-color="#fff0e9" />
+      <stop offset="1" stop-color="#fffdf2" />
+    </linearGradient>
+    <linearGradient id="bouquet-inner" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#e9c4c1" />
+      <stop offset=".5" stop-color="#fff8ea" />
+      <stop offset="1" stop-color="#f5e3cc" />
+    </linearGradient>
+    <radialGradient id="mum-cushion" cx="37%" cy="30%" r="73%">
+      <stop stop-color="#fff8e9" />
+      <stop offset=".56" stop-color="#f8e2dc" />
+      <stop offset="1" stop-color="#b98292" />
+    </radialGradient>
+
+    <path id="mum-guard" d="M0 14C-10 0-17-18-14-39Q-12-56 0-67Q12-59 15-41C18-22 9 3 0 14Z" />
+    <path id="mum-outer" d="M0 15C-12-1-18-25-12-43Q-8-56 2-61C13-51 18-32 13-13C9 1 4 10 0 15Z" />
+    <path id="mum-middle" d="M0 14C-10-1-14-19-10-34Q-6-47 2-50Q12-41 13-27C14-9 5 8 0 14Z" />
+    <path id="mum-inner" d="M0 11C-9-2-12-17-5-29Q2-39 8-29C15-15 7 4 0 11Z" />
+    <g id="chrys-leaf" fill="url(#bouquet-leaf)" stroke="#4f7155" stroke-width="1.6" stroke-linejoin="round">
+      <path d="M0 0C-24-6-42-31-51-63Q-37-55-27-58Q-23-72-31-80Q-15-80 0-98Q17-78 14-68Q30-73 44-62Q34-48 28-45Q36-32 45-28Q23-7 0 0Z" />
+      <path d="M0-3Q0-48 0-88M0-37Q-18-52-45-62M0-35Q18-50 39-60M0-18Q-16-29-34-38M0-17Q16-27 34-33" fill="none" stroke="#bdd0a8" stroke-width="1.25" opacity=".7" />
+    </g>
+
+    <g id="mum-bloom">
+      <ellipse cx="8" cy="12" rx="106" ry="103" fill="#916e78" opacity=".3" />
+      <circle r="107" fill="url(#mum-cushion)" />
+      <g fill="#d49dad" stroke="#b87e90" stroke-width="1.1" opacity=".85">
+        @for (petal of guardPetals; track petal.id) {
+          <use href="#mum-guard" [attr.transform]="petal.transform" />
+        }
+      </g>
+      <g fill="url(#bouquet-outer)" stroke="#c994a3" stroke-width="1.2">
+        @for (petal of outerPetals; track petal.id) {
+          <use href="#mum-outer" [attr.transform]="petal.transform" />
+        }
+      </g>
+      <g fill="url(#bouquet-middle)" stroke="#d9b4b7" stroke-width="1.25">
+        @for (petal of middlePetals; track petal.id) {
+          <use href="#mum-middle" [attr.transform]="petal.transform" />
+        }
+      </g>
+      <g fill="url(#bouquet-inner)" stroke="#dfc2bd" stroke-width="1.25">
+        @for (petal of innerPetals; track petal.id) {
+          <use href="#mum-inner" [attr.transform]="petal.transform" />
+        }
+      </g>
+      <g fill="#fff2e1" stroke="#dec9bd" stroke-width="1.3">
+        @for (petal of crownPetals; track petal.id) {
+          <use href="#mum-inner" [attr.transform]="petal.transform" />
+        }
+      </g>
+      <g fill="#fff9eb" stroke="#e0cbbf" stroke-width="1.35">
+        @for (petal of heartPetals; track petal.id) {
+          <use href="#mum-inner" [attr.transform]="petal.transform" />
+        }
+      </g>
+      <circle r="5" fill="#edd9c3" />
+    </g>
+    <g id="mum-tilted">
+      <ellipse cy="27" rx="111" ry="72" fill="#aa7788" opacity=".38" />
+      <path d="M-105 19Q-79 69-22 78Q0 84 22 78Q79 69 105 19Q69 50 0 50Q-69 50-105 19Z" fill="#789370" stroke="#54765b" stroke-width="2" />
+      <path d="M-85 43Q-52 66-4 70M85 43Q52 66 4 70" fill="none" stroke="#b6c69e" stroke-width="2" opacity=".7" />
+      <use href="#mum-bloom" transform="translate(0 -16) scale(1 .7)" />
+    </g>
+    <g id="lavender-floret-a">
+      <circle r="8.2" fill="#d9a7b3" opacity=".78" />
+      <path d="M0-8C3-10 5.5-7.8 4-4.1C8-5.7 10.2-2.1 7 .9C10 4 6.8 7.8 3.1 5.8C1.8 9.3-2.7 10-4.2 5.9C-8.4 7.7-11 3.8-7.7 .7C-10.5-2.8-7-6.8-3.9-5C-5.3-8.6-2.2-10.5 0-8Z" fill="#fffdf7" stroke="#efdfe1" stroke-width=".8" />
+      <circle r="1.7" fill="#d5b69a" />
+    </g>
+    <g id="lavender-floret-b">
+      <circle r="7.3" fill="#deb6bf" opacity=".78" />
+      <path d="M0-7C2.7-9.2 5.2-6.8 3.6-3.6C7.3-4.9 9.2-1.3 6.1 1C8.7 4.1 5.5 7.4 2.5 5.3C.7 8.7-3.4 8.3-4.1 5C-7.8 6.1-9.5 2.7-6.5 0C-8.8-3.1-5.9-6.5-3.2-4.5C-4.1-7.1-1.5-9.2 0-7Z" fill="#fff4f1" stroke="#ecd2d6" stroke-width=".75" />
+      <circle r="1.5" fill="#cfa98b" />
+    </g>
+    <g id="lavender-spray-a">
+      <path d="M0 0Q-4-38-3-87M-3-28Q-31-44-52-54M-3-49Q23-69 39-80M-3-68Q-26-88-31-101M-3-78Q16-100 22-110M-27-42Q-43-37-58-34M19-67Q42-62 57-54" fill="none" stroke="#819b7d" stroke-width="1.35" stroke-linecap="round" />
+      <g id="lavender-flowers-a">
+        <use href="#lavender-floret-a" transform="translate(-3 -88)" />
+        <use href="#lavender-floret-b" transform="translate(-52 -54) scale(.92)" />
+        <use href="#lavender-floret-a" transform="translate(39 -80) scale(.9)" />
+        <use href="#lavender-floret-b" transform="translate(-31 -101) scale(.81)" />
+        <use href="#lavender-floret-a" transform="translate(22 -110) scale(.78)" />
+        <use href="#lavender-floret-b" transform="translate(-58 -34) scale(.77)" />
+        <use href="#lavender-floret-a" transform="translate(57 -54) scale(.78)" />
+        <use href="#lavender-floret-b" transform="translate(-27 -43) scale(.76)" />
+        <use href="#lavender-floret-a" transform="translate(19 -68) scale(.76)" />
+      </g>
+    </g>
+    <g id="lavender-spray-b">
+      <path d="M0 0Q8-40 7-95M7-32Q-22-46-47-54M7-56Q31-70 54-86M7-79Q-12-98-18-111M7-88Q26-106 36-118M-20-45Q-39-38-60-35M31-70Q52-64 66-54" fill="none" stroke="#819b7d" stroke-width="1.35" stroke-linecap="round" />
+      <g id="lavender-flowers-b">
+        <use href="#lavender-floret-b" transform="translate(7 -96)" />
+        <use href="#lavender-floret-a" transform="translate(-47 -54) scale(.92)" />
+        <use href="#lavender-floret-b" transform="translate(54 -86) scale(.88)" />
+        <use href="#lavender-floret-a" transform="translate(-18 -111) scale(.79)" />
+        <use href="#lavender-floret-b" transform="translate(36 -118) scale(.79)" />
+        <use href="#lavender-floret-a" transform="translate(-60 -35) scale(.77)" />
+        <use href="#lavender-floret-b" transform="translate(66 -54) scale(.78)" />
+        <use href="#lavender-floret-a" transform="translate(-20 -45) scale(.76)" />
+        <use href="#lavender-floret-b" transform="translate(31 -70) scale(.75)" />
+      </g>
+    </g>
+  </defs>
+
+  <g class="gathered-stems" fill="none" stroke="url(#bouquet-stem)" stroke-linecap="round">
+    @for (stem of lavenderStems; track stem.id) {
+      <path [attr.d]="stem.path" [attr.stroke-width]="stem.width" />
+    }
+    <path d="M396 755C351 604 278 447 225 402" stroke-width="7.5" />
+    <path d="M398 755C371 607 333 363 305 243" stroke-width="6.5" />
+    <path d="M401 755C398 613 401 454 400 410" stroke-width="9" />
+    <path d="M403 755C420 605 478 369 486 259" stroke-width="7" />
+    <path d="M406 755C451 619 496 483 527 451" stroke-width="7.5" />
+    <path d="M409 755C480 621 580 470 606 351" stroke-width="6.5" />
+    <path d="M399 755C380 639 357 551 340 495" stroke-width="6" />
+  </g>
+
+  <g class="bouquet-leaves">
+    <use href="#chrys-leaf" transform="translate(359 625) rotate(-51) scale(1.04)" />
+    <use href="#chrys-leaf" transform="translate(431 615) rotate(48) scale(1.02)" />
+    <use href="#chrys-leaf" transform="translate(377 673) rotate(-64) scale(.84)" />
+    <use href="#chrys-leaf" transform="translate(417 675) rotate(62) scale(.82)" />
+    <use href="#chrys-leaf" transform="translate(378 568) rotate(-28) scale(.74)" />
+    <use href="#chrys-leaf" transform="translate(429 554) rotate(30) scale(.73)" />
+    <use href="#chrys-leaf" transform="translate(400 713) rotate(-43) scale(.57)" />
+    <use href="#chrys-leaf" transform="translate(406 714) rotate(42) scale(.56)" />
+  </g>
+
+  <g class="lavender-back">
+    @for (stem of backSprays; track stem.id) {
+      <use [attr.href]="'#lavender-spray-' + stem.spray" [attr.transform]="stem.transform" />
+    }
+  </g>
+
+  <g class="chrysanthemum-heads">
+    <use href="#mum-tilted" transform="translate(305 170) rotate(-13) scale(.58 .62)" />
+    <use class="ivory-head" href="#mum-bloom" transform="translate(486 188) rotate(10) scale(.62 .65)" />
+    <use href="#mum-tilted" transform="translate(606 288) rotate(15) scale(.52 .56)" />
+  </g>
+
+  <g class="lavender-middle">
+    @for (stem of middleSprays; track stem.id) {
+      <use [attr.href]="'#lavender-spray-' + stem.spray" [attr.transform]="stem.transform" />
+    }
+    @for (stem of frontSprays; track stem.id) {
+      <use [attr.href]="'#lavender-spray-' + stem.spray" [attr.transform]="stem.transform" />
+    }
+  </g>
+
+  <g class="chrysanthemum-heads">
+    <use href="#mum-bloom" transform="translate(225 318) rotate(-12) scale(.69 .73)" />
+    <use href="#mum-bloom" transform="translate(400 300) rotate(4) scale(.87 .92)" />
+    <use href="#mum-bloom" transform="translate(527 375) rotate(11) scale(.66 .7)" />
+    <use href="#mum-bloom" transform="translate(340 438) rotate(-7) scale(.5 .53)" />
+  </g>
+
+  <g class="lavender-front">
+    @for (stem of frontSprays; track stem.id) {
+      <use [attr.href]="'#lavender-flowers-' + stem.spray" [attr.transform]="stem.transform" />
+    }
+  </g>
+
+  <g class="twine" fill="none" stroke="#ae8b73" stroke-linecap="round">
+    <path d="M378 713Q398 723 422 709M378 722Q398 734 421 719" stroke-width="4.5" />
+    <path d="M400 721Q381 727 382 738Q399 735 402 723Q418 724 423 738Q406 737 400 721Z" fill="#d5b19e" stroke-width="1.5" />
+    <path d="M399 727Q389 752 393 767M406 727Q417 748 420 761" stroke-width="2.4" />
+  </g>
+</svg>

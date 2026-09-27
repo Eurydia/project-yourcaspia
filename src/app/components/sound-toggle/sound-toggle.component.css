@@ -1,0 +1,48 @@
+:host {
+  position: absolute;
+  z-index: 20;
+  right: clamp(1.5rem, 4vw, 3.5rem);
+  bottom: clamp(1.5rem, 4vw, 3.5rem);
+  display: block;
+}
+
+.sound-toggle {
+  display: grid;
+  width: 3rem;
+  height: 3rem;
+  padding: 0;
+  place-items: center;
+  border: 1px solid #927f67;
+  border-radius: 50%;
+  color: #496c58;
+  background: #fffaf1;
+  box-shadow: 0 .3rem .8rem rgba(54, 72, 51, .18);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.sound-toggle:hover {
+  background: #f5e8e8;
+}
+
+.sound-toggle:focus-visible {
+  outline: 3px solid #9a6878;
+  outline-offset: 3px;
+}
+
+.sound-toggle svg {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+.speaker { fill: currentColor; }
+.sound-stroke {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-width: 2;
+}
+
+@media (max-width: 43rem) {
+  :host { right: 1.5rem; bottom: 1.5rem; }
+}

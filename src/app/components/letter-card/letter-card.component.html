@@ -1,0 +1,32 @@
+<div class="overlay">
+  <div class="scrim" aria-hidden="true" (click)="closed.emit()"></div>
+  <article
+    #letter
+    class="letter"
+    tabindex="-1"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="letter-title"
+    aria-describedby="letter-message"
+  >
+    <div class="letter-border" aria-hidden="true"></div>
+    <h2 id="letter-title">Congratulations ✦</h2>
+    <div id="letter-message" class="message">
+      <p>
+        First of all, I hope you wouldn't mind this letter being in English. It's harder for you
+        this way, but a lot easier for me to just hide behind these words instead of something you
+        can instantly understand without a middle man.
+      </p>
+      <p>
+        With that said, congratulations! It's so surreal to think that you've grown so much. I guess
+        it really has been that long since high school. I can still remember our classes together
+        like it was yesterday.
+      </p>
+      <p>
+        I digress. I wish you the very best in everything you do. I hope you are blessed with
+        wealth, with good health and good company. I hope we can continue to cherish this friendship
+        for years to come!
+      </p>
+    </div>
+  </article>
+</div>
